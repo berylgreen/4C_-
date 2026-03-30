@@ -1,0 +1,371 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>往届赛事-中国大学生计算机设计大赛</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="往届赛事">
+<META Name="keywords" Content="中国大学生计算机设计大赛,往届赛事" />
+
+<link href="css/style.css" type="text/css" rel="stylesheet">
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+<script type="text/javascript">
+jQuery.browser={};(function(){jQuery.browser.msie=false; jQuery.browser.version=0;if(navigator.userAgent.match(/MSIE ([0-9]+)./)){ jQuery.browser.msie=true;jQuery.browser.version=RegExp.$1;}})();
+</script>
+
+
+
+<!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e7847525255574200050000435d -->
+<link rel="stylesheet" type="text/css" href="wej_list.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1043,'/wej_list.jsp',-1,1825439128)</script>
+</head>
+<body>
+<div class="wid100 fl">
+    <div class="top">
+        
+<a href="https://2026.jsjds.com.cn/" target="_blank" class="logo"><img src="images/new-logo.JPG"></a>
+        <div class="top-right fr">
+                 <script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script>
+            <!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script><style>
+    #appu2 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu2 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu2"></div>
+<script type="text/html" id="htmlu2">
+    <div id="appu2">
+        <div v-if="!isError">
+        
+        
+        <div class="search fr">
+                <input  class="search-input" value="请输入搜索内容..." autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit"> 
+                <input name="search-btn" type="image" class="search-btn" src="images/search-btn.png" v-on:click="onSubmit()"/>
+            </div>
+        
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu2").html($("#htmlu2").text());
+</script>
+<script>
+    var appOwner = "1825439128";
+    var token = gettoken(10);
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu2",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu2 = document.querySelector("#appu2");
+   if (appElementu2 && appElementu2.__vue__) {
+
+   } else {
+      $("#divu2").html($("#htmlu2").text());
+      var appOwner = "1825439128";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou2 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu2(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu2();
+        }
+      };
+
+      function onSubmitu2(e) {
+        queryInfou2.query.keyWord= $("#appu2  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou2.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script>
+        </div>
+    </div>
+</div> 
+<div class="menu-nav fl">
+    <div id="menu">    
+      <ul class="l1-nav">    
+        <li class="l1-nav">  
+          <a class="l1-nav" href="index.htm">首页</a>
+        </li>
+        <li class="l1-nav">  
+          <a class="l1-nav" href="dsdt.htm">大赛动态</a>
+        </li>
+        <li class="l1-nav">  
+          <a class="l1-nav" href="wjss.htm">往届赛事</a>
+        </li>
+        <li class="l1-nav">  
+          <a class="l1-nav" href="gyds1/dsjj.htm">关于大赛</a>
+          <ul class="l2-nav">       
+            <li class="l2-nav"><a class="l2-nav" href="gyds1/dsjj.htm">大赛简介</a></li>
+            <li class="l2-nav"><a class="l2-nav" href="gyds1/csyq.htm">参赛要求</a></li>
+            <li class="l2-nav"><a class="l2-nav" href="gyds1/lxfs.htm">联系方式</a></li>
+            <li class="l2-nav"><a class="l2-nav" href="gyds1/wyds.htm">我与大赛</a></li>
+          </ul>
+        </li>
+        <li class="l1-nav">  
+          <a class="l1-nav" href="zlxz.htm">资料下载</a>
+        </li>
+        <li class="l1-nav">  
+          <a class="l1-nav" href="gsjs1.htm">国赛决赛</a>
+          <ul class="l2-nav">       
+            <li class="l2-nav"><a class="l2-nav" href="gsjs1/shjsq.htm">上海决赛区</a></li>
+            <li class="l2-nav"><a class="l2-nav" href="gsjs1/hzjsq.htm">杭州决赛区</a></li>
+            <li class="l2-nav"><a class="l2-nav" href="gsjs1/njnjsq.htm">南京南决赛区</a></li>
+            <li class="l2-nav"><a class="l2-nav" href="gsjs1/njd2jsq.htm">南京东2决赛区</a></li>
+            <li class="l2-nav"><a class="l2-nav" href="gsjs1/jnjsq.htm">济南决赛区</a></li>
+            <li class="l2-nav"><a class="l2-nav" href="gsjs1/njd1jsq.htm">南京东1决赛区</a></li>
+          </ul>
+        </li>
+
+</ul>
+    
+    </div>  
+</div> 
+    <div class="list-banner">
+    <img src="images/banner11.PNG" style="width:100%" />
+</div>
+
+
+<div class="mainWrap cleafix">
+    <div class="main w1000">
+
+        <div>
+            <div class="local fl">
+                <h3>
+往届赛事</h3>
+                <div class="dqwz">
+                        <a href="index.htm">首页</a>
+                >
+                <a href="wjss.htm">往届赛事</a>
+</div>
+
+            </div>
+            <div class="list fl">
+                
+
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><ul>
+
+    <li><a href="info/1043/2204.htm">2025年（第18届）中国大学生计算机设计大赛 申诉投诉处理结果公告</a><i>2025-09-28</i></li>
+
+    <li><a href="info/1043/2434.htm">2025年（第18届）中国大学生计算机设计大赛获奖公告</a><i>2025-09-27</i></li>
+
+    <li><a href="info/1043/2424.htm">2025年（第18届）中国大学生计算机设计大赛 评审结果公示</a><i>2025-09-08</i></li>
+
+    <li><a href="info/1043/2194.htm">4C2025关于参赛作品信息限时核查完善的通知</a><i>2025-06-24</i></li>
+
+    <li><a href="info/1043/2184.htm">4C2025年国赛入围作品信息公告</a><i>2025-06-24</i></li>
+
+    <li><a href="info/1043/2174.htm">2025年（第18届）中国大学生计算机设计大赛 省级赛上推作品信息公示</a><i>2025-06-05</i></li>
+
+    <li><a href="info/1043/2444.htm">2025年4C国赛5个决赛区的参赛指南</a><i>2025-06-03</i></li>
+
+    <li><a href="info/1043/2414.htm">4C2025年启动会顺利召开</a><i>2025-04-18</i></li>
+
+    <li><a href="info/1043/2494.htm">《教学要求第 7 版》系列教材编写申请通知</a><i>2024-11-09</i></li>
+
+    <li><a href="info/1043/2454.htm">关于举办4C2025国赛启动等会议的通知</a><i>2025-02-11</i></li>
+
+    <li><a href="info/1043/2484.htm">4C2025大赛通知</a><i>2025-01-04</i></li>
+
+    <li><a href="info/1043/2404.htm">中国大学生计算机设计大赛顶层设计高峰论坛暨全国高等院校计算机教学与实践研讨会...</a><i>2024-10-23</i></li>
+
+    <li><a href="info/1043/2394.htm">4C2024杭州决赛区信息可视化与计算机音乐两类作品现场决赛圆满举办</a><i>2024-08-26</i></li>
+
+    <li><a href="info/1043/2384.htm">4C2024厦门决赛区物联网应用和数媒动漫与短片类现场决赛成功举办</a><i>2024-08-26</i></li>
+
+    <li><a href="info/1043/2374.htm">4C2024南京决赛区人工智能应用与国际生“汉学”决赛在东南大学成功举办</a><i>2024-08-16</i></li>
+
+    <li><a href="info/1043/2364.htm">4C2024沈阳决赛区微课类和数媒静态设计类现场决赛成功举办</a><i>2024-08-11</i></li>
+
+    <li><a href="info/1043/2354.htm">4C2024济南决赛区软件应用与开发类现场决赛圆满落幕</a><i>2024-07-29</i></li>
+
+    <li><a href="info/1043/2344.htm">4C2024上海决赛区大数据应用和数媒游戏与交互设计两类作品现场决赛圆满收官</a><i>2024-07-28</i></li>
+</ul>
+ <div style="margin-top:10px;width:100%;float:left;">
+    <link rel="stylesheet" Content-type="text/css" href="/system/resource/css/pagedown/sys.css"><div class="pb_sys_common pb_sys_normal pb_sys_style1" style="margin-top:10px;text-align:center;"><span class="p_t">共159条</span> <span class="p_pages"><span class="p_first_d p_fun_d">首页</span><span class="p_prev_d p_fun_d">上页</span><span class="p_no_d">1</span><span class="p_no"><a href="wjss/8.htm">2</a></span><span class="p_no"><a href="wjss/7.htm">3</a></span><span class="p_no"><a href="wjss/6.htm">4</a></span><span class="p_no"><a href="wjss/5.htm">5</a></span><span class="p_dot">...</span><span class="p_no"><a href="wjss/1.htm">9</a></span><span class="p_next p_fun"><a href="wjss/8.htm">下页</a></span><span class="p_last p_fun"><a href="wjss/1.htm">尾页</a></span></span></div>
+    
+</div><script>_showDynClickBatch(['dynclicks_u7_2204','dynclicks_u7_2434','dynclicks_u7_2424','dynclicks_u7_2194','dynclicks_u7_2184','dynclicks_u7_2174','dynclicks_u7_2444','dynclicks_u7_2414','dynclicks_u7_2494','dynclicks_u7_2454','dynclicks_u7_2484','dynclicks_u7_2404','dynclicks_u7_2394','dynclicks_u7_2384','dynclicks_u7_2374','dynclicks_u7_2364','dynclicks_u7_2354','dynclicks_u7_2344'],[2204,2434,2424,2194,2184,2174,2444,2414,2494,2454,2484,2404,2394,2384,2374,2364,2354,2344],"wbnews", 1825439128)</script>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="foot fl">
+    <div class="wid1000">
+        <!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+
+
+<div class="foot-left fl">
+<p>版权所有©中国大学生计算机设计大赛组织委员会&nbsp; &nbsp; 网站建设：北京语言大学信息科学学院； 技术支持：北京语言大学信息化办公室</p>
+</div>
+
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
